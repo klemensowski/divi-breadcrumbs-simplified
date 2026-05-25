@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local build/package artifacts.
+*.zip
+*.tar.gz
+
+# Editor and OS noise.
+.idea/
+.vscode/
